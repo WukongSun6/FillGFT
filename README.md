@@ -73,35 +73,6 @@ Core dependencies: `numpy`, `pandas`, `scipy`, `scikit-learn`, `scanpy`, `anndat
 
 ---
 
-## Repository layout
-
-```
-FillGFT/
-├── fillgft/                  core package
-│   ├── utils.py              coordinate checks and array/pixel ratios
-│   ├── gft.py                Laplacian, Fourier basis, basis extension, filtering
-│   ├── fillgft.py            fill_spots_using_gft, SVG detection, tiling
-│   └── fill.py               coordinate generation and platform entry points
-├── pipelines/                four self-contained platform pipelines
-│   ├── pipeline_visium.py
-│   ├── pipeline_visiumHD.py
-│   ├── pipeline_slidetags.py
-│   └── pipeline_3Dstereoseq.py
-├── scripts/                  case studies and benchmarks
-│   ├── case1_visium_HumanBreastCancer/
-│   ├── case2_visiumHD/
-│   ├── case3_slidetags/
-│   ├── case4_3D/
-│   ├── benchmark/
-│   ├── benchmark_sub/
-│   └── benchmark_time/
-├── bench/                    third-party methods for comparison (large; not tracked by git)
-├── figures/                  generated figures (not tracked by git)
-├── environment.yml
-├── requirements.txt
-├── pyproject.toml
-└── README.md
-```
 
 ---
 
