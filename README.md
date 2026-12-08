@@ -1,6 +1,10 @@
 # FillGFT
 
-**Graph Fourier transform-based imputation and resolution enhancement for spatial transcriptomics.**
+**FillGFT: high-fidelity super-resolution filling and 3D reconstruction for spatial transcriptomics via graph Fourier transform.**
+# Manuscript under review
+
+**Status:** This repository accompanies a manuscript currently under peer review.
+The source code is not yet publicly available. It will be released upon acceptance.
 
 FillGFT reconstructs expression at spatial locations that were never measured. It builds a
 nearest-neighbour graph over the spot coordinates, diagonalises the graph Laplacian to obtain
